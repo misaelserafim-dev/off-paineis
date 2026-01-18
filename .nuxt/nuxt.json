@@ -1,9 +1,9 @@
 {
-  "_hash": "fsvLCBhu5J3umfj-yBWWnwm3QOGMGanmkqw3M0yap7c",
+  "_hash": "CFkOPJ4RgSgG--GvQmhwV1Htdq6cBU64MT4QBBZXV70",
   "project": {
-    "rootDir": "D:/labtrack/templatePropaganda"
+    "rootDir": "C:/aiooh/off-paineis"
   },
   "versions": {
-    "nuxt": "3.17.7"
+    "nuxt": "4.1.3"
   }
 }

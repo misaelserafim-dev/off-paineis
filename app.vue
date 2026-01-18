@@ -1,5 +1,5 @@
 <template>
-  <NuxtLayout>
+  <NuxtLayout class="scroll-smooth">
     <NuxtPage />
   </NuxtLayout>
 </template>

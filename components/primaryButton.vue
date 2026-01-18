@@ -1,5 +1,26 @@
 <template>
-  <button class="bg-primary text-white font-semibold text-base leading-none tracking-normal px-4 py-1.5 hover:bg-primary/90 transition rounded-full flex items-center justify-center duration-300 ease-in-out">
+  <button
+    class="
+      bg-primary
+      text-white
+      text-base
+      font-bold
+      px-[14px]
+      py-[6px]
+      rounded-[8px]
+      hover:bg-primary/90
+      transition
+      duration-300
+      ease-in-out
+      flex
+      items-center
+      justify-center
+      focus-visible:outline
+      focus-visible:outline-2
+      focus-visible:outline-offset-2
+      focus-visible:outline-primary
+    "
+  >
     <slot />
   </button>
 </template>

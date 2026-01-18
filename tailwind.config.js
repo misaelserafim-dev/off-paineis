@@ -19,9 +19,11 @@ module.exports = {
     },
     extend: {
       colors: {
-        primary: '#1B518F',
+        primary: '#F08116',
         secondary: '#8F1F1A',
-        nu_yellow: '#FFEC1B',
+        black: '#000000',
+        white: '#FFFFFF',
+        dark: '#27173A',
       },
       boxShadow: {
         'custom-light': '4px 4px 10px 0px rgba(0, 0, 0, 0.1)',
@@ -35,7 +37,7 @@ module.exports = {
         '3': '0.75rem'
       },
       fontFamily: {
-        montserrat: ['Montserrat', 'sans-serif'],
+        poppins: ['Poppins', 'sans-serif'],
       },
     },
   },
